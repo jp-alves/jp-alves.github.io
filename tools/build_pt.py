@@ -91,27 +91,27 @@ PER_PAGE = {
         "<span>Pause</span>": "<span>Pausar</span>",
         ">All projects<": ">Todos os projetos<",
         "Gold prospectivity in the Tapajós": "Prospectividade de ouro no Tapajós",
-        "A CatBoost model that shrank the area worth prospecting for gold to 12.4% of the territory.":
-            "Um modelo CatBoost que reduziu a área a prospectar para ouro a 12,4% do território.",
+        "CatBoost cut the gold search area to 12.4% of the territory.":
+            "O CatBoost reduziu a área de busca por ouro a 12,4% do território.",
         "News sentiment and PRIO3 returns": "Sentimento de notícias e retornos da PRIO3",
-        "FinBERT-PT-BR on ten years of oil headlines: returns ran up to 30 points higher after neutral or positive news.":
-            "FinBERT-PT-BR em dez anos de manchetes do setor de petróleo: retornos até 30 pontos maiores após notícias neutras ou positivas.",
+        "Returns up to 30 points higher after neutral or positive news.":
+            "Retornos até 30 pontos maiores após notícias neutras ou positivas.",
         "Carbon storage in basalts": "Armazenamento de carbono em basaltos",
-        "Machine learning to forecast density, porosity and permeability of Paraná Basin basalts.":
-            "Machine learning para prever densidade, porosidade e permeabilidade dos basaltos da Bacia do Paraná.",
+        "Forecasting density, porosity and permeability with ML.":
+            "Previsão de densidade, porosidade e permeabilidade.",
         "15 million Brazilian flights": "15 milhões de voos no Brasil",
-        "DuckDB and SQL across 23 years of aviation data: traffic peaks, hubs and delay hotspots.":
-            "DuckDB e SQL em 23 anos de dados da aviação: picos de tráfego, hubs e pontos críticos de atraso.",
+        "23 years of flights in DuckDB and SQL: traffic peaks, hubs and delays.":
+            "23 anos de voos em DuckDB e SQL: picos de tráfego, hubs e atrasos.",
         "Magnetic lineaments clustering": "Agrupamento de lineamentos magnéticos",
-        "Jenks natural breaks and non-parametric tests to group lineaments in the Ponta Grossa Arc.":
-            "Quebras naturais de Jenks e testes não paramétricos para agrupar lineamentos no Arco de Ponta Grossa.",
+        "Jenks breaks and non-parametric tests in the Ponta Grossa Arc.":
+            "Jenks e testes não paramétricos no Arco de Ponta Grossa.",
         ">Porosity and permeability<": ">Porosidade e permeabilidade<",
-        "Orthogonal-polynomial regression on basalt cores to screen carbon-storage reservoirs.":
-            "Regressão com polinômios ortogonais em testemunhos de basalto para triagem de reservatórios de carbono.",
-        "Solving a crime with SQLite and pandas, from simple SELECTs to multi-table JOINs.":
-            "Resolvendo um crime com SQLite e pandas, de SELECTs simples a JOINs entre várias tabelas.",
+        "Basalt core regression to screen carbon-storage reservoirs.":
+            "Regressão em basaltos para triar reservatórios de carbono.",
+        "Solving a crime with SQLite and pandas, from SELECTs to JOINs.":
+            "Resolvendo um crime com SQLite e pandas, de SELECTs a JOINs.",
         "A lightweight Chrome extension for opening your most-used sites.":
-            "Uma extensão leve do Chrome para abrir os sites que você mais usa.",
+            "Extensão do Chrome para abrir os sites que você mais usa.",
         'aria-label="Previous project"': 'aria-label="Projeto anterior"',
         'aria-label="Next project"': 'aria-label="Próximo projeto"',
         'aria-label="Choose a project"': 'aria-label="Escolha um projeto"',
