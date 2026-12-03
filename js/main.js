@@ -161,7 +161,7 @@
       B = mobile ? w * 0.7 : Math.max(260, Math.min(460, w * 0.34));
       S = B / RATIO;
       GAP = mobile ? 10 : 16;
-      H = Math.round(B * 0.6 + (mobile ? 178 : 168));
+      H = Math.round(B * 0.6 + (mobile ? 202 : 192));
       cards.forEach(function (c) {
         c.el.style.width = B + "px";
         c.el.style.height = H + "px";

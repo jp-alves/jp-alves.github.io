@@ -552,7 +552,7 @@ a:hover { color: var(--indigo-deep); text-decoration-thickness: 2px; }
   position: relative;
   flex: none;
   width: var(--card-w);
-  height: calc(var(--media-h) + 10.5rem);
+  height: calc(var(--media-h) + 12rem);
   overflow: hidden;
   border: 1px solid var(--rule);
   border-radius: 22px;
@@ -590,7 +590,7 @@ a:hover { color: var(--indigo-deep); text-decoration-thickness: 2px; }
   font-size: 0.96rem;
   line-height: 1.45;
   display: -webkit-box;
-  -webkit-line-clamp: 2;
+  -webkit-line-clamp: 3;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
