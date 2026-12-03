@@ -1,0 +1,3 @@
+# Local tool cache
+.impeccable/hook.cache.json
+__pycache__/

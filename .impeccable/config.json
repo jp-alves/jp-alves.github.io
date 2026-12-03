@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "*.html"
+        ],
+        "createdAt": "2026-11-27T04:01:56.128Z",
+        "reason": "User brief explicitly requires a white-beige background for the site"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "*.html"
+        ],
+        "createdAt": "2026-11-27T04:02:22.190Z",
+        "reason": "Model judgment: hairline-ruled lists (projects, strata, channels, CV entries) intentionally sit flush against their rules with vertical padding; no boxed containers affected"
+      }
+    ]
+  }
+}

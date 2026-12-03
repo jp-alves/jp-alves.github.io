@@ -1,0 +1,377 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-27T04:09:35+00:00",
+  "title": "Design System: João Alves",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Survey Paper",
+        "canonical": "oklch(96.2% 0.011 84.6)",
+        "tonalRamp": [
+          "#0d0b06",
+          "#27241e",
+          "#433f39",
+          "#615d56",
+          "#807d76",
+          "#a29e97",
+          "#c7c4bc",
+          "#f2eee6"
+        ]
+      },
+      "paper-deep": {
+        "role": "neutral",
+        "displayName": "Deep Paper",
+        "canonical": "oklch(92.7% 0.020 84.6)",
+        "tonalRamp": [
+          "#0f0a03",
+          "#292319",
+          "#453f34",
+          "#635d51",
+          "#837d70",
+          "#a49e91",
+          "#cac3b6",
+          "#f5eee0"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Graphite Ink",
+        "canonical": "oklch(26.0% 0.024 264.0)",
+        "tonalRamp": [
+          "#060b15",
+          "#1e2430",
+          "#39404d",
+          "#575e6c",
+          "#767d8c",
+          "#979fae",
+          "#bcc4d4",
+          "#e7effe"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Soft Graphite",
+        "canonical": "oklch(46.7% 0.021 264.4)",
+        "tonalRamp": [
+          "#070b14",
+          "#1f242e",
+          "#3a404b",
+          "#585e6a",
+          "#777d8a",
+          "#989fac",
+          "#bdc4d2",
+          "#e7effd"
+        ]
+      },
+      "indigo": {
+        "role": "primary",
+        "displayName": "Index Indigo",
+        "canonical": "oklch(37.3% 0.151 282.8)",
+        "tonalRamp": [
+          "#0b0032",
+          "#220269",
+          "#392b8b",
+          "#554caf",
+          "#726ed3",
+          "#9290f9",
+          "#bbbdfd",
+          "#ecedfe"
+        ]
+      },
+      "indigo-deep": {
+        "role": "primary",
+        "displayName": "Deep Indigo",
+        "canonical": "oklch(30.6% 0.126 282.6)",
+        "tonalRamp": [
+          "#0b0033",
+          "#20115d",
+          "#39327f",
+          "#5551a1",
+          "#7372c5",
+          "#9393ea",
+          "#bbbdfe",
+          "#ecedfe"
+        ]
+      },
+      "marker": {
+        "role": "secondary",
+        "displayName": "Highlighter Yellow",
+        "canonical": "oklch(87.1% 0.155 96.6)",
+        "tonalRamp": [
+          "#110b00",
+          "#2c2400",
+          "#4b3f04",
+          "#6d5d12",
+          "#917d1b",
+          "#b79d17",
+          "#e1c334",
+          "#feefb0"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "rgba(30, 36, 48, 0.16)",
+        "tonalRamp": []
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Page titles in hero and page heads, closing band headline; home hero narrows to wdth 90."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section heads and the home intro statement."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Project names, prose and CV section heads."
+      },
+      "subtitle": {
+        "displayName": "Subtitle",
+        "purpose": "CV roles, article titles, empty-state heading, channel names."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Line under a page title; first intro paragraph."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text at 60-66ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Definition terms, legends, captions, footer; soft graphite, sentence case."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Coordinates, dates and scale figures only; tabular figures."
+      }
+    },
+    "fontLoading": "<link href=\"https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Spline+Sans+Mono:wght@400;500&display=swap\" rel=\"stylesheet\">",
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The single easing curve for every transition and entrance (CSS --ease-out)."
+      },
+      {
+        "name": "duration-color",
+        "value": "0.2s",
+        "purpose": "Link, filter chip and row-title colour changes."
+      },
+      {
+        "name": "duration-button",
+        "value": "0.25s",
+        "purpose": "Button fill, outline and press transitions; arrow slide 0.3s."
+      },
+      {
+        "name": "duration-reveal",
+        "value": "0.35s",
+        "purpose": "Nav underline growth and channel arrow slide."
+      },
+      {
+        "name": "duration-menu",
+        "value": "0.45s",
+        "purpose": "Mobile menu clip-path wipe."
+      },
+      {
+        "name": "entrance-settle",
+        "value": "0.9s settle (translateY 12px + blur 3px to none)",
+        "purpose": "Hero headline, the one orchestrated entrance; lede and actions rise 0.7s at 0.08s and 0.14s delays."
+      },
+      {
+        "name": "contour-fade",
+        "value": "1400ms",
+        "purpose": "Contour lines fade in from 0 to full opacity."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "transitions and animations 0.01ms; contour field static",
+        "purpose": "prefers-reduced-motion: reduce."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "mobile",
+        "value": "640px"
+      },
+      {
+        "name": "tablet",
+        "value": "900px"
+      },
+      {
+        "name": "contour-cell",
+        "value": "700px",
+        "purpose": "Canvas grid cell 12px and well radius 80% below this width."
+      }
+    ],
+    "contourField": {
+      "rendering": "3-octave static simplex noise (scale, x2.3, x6.5 detail), marching squares once per resize, every 5th level (index 2 mod 5) is an index contour at 1.35px; regular lines 0.85px; round caps.",
+      "pointer": "radial push m = (1 - d/R)^2 * R * push * strength; R jittered +/-22% by angle for an organic tear; exact pointer position, no easing; segments torn wider than 2 cells are dropped so lines part; no pointer marker.",
+      "variants": {
+        "hero": {
+          "line": "ink",
+          "index": "indigo",
+          "lineAlpha": 0.3,
+          "indexAlpha": 0.62,
+          "levels": 22,
+          "radius": 150,
+          "push": 0.62,
+          "knockout": true,
+          "wander": false
+        },
+        "band": {
+          "line": "ink",
+          "index": "indigo",
+          "lineAlpha": 0.22,
+          "indexAlpha": 0.5,
+          "levels": 18,
+          "radius": 120,
+          "push": 0.55,
+          "knockout": true
+        },
+        "dark": {
+          "line": "paper",
+          "index": "marker",
+          "lineAlpha": 0.16,
+          "indexAlpha": 0.42,
+          "levels": 18,
+          "radius": 140,
+          "push": 0.6,
+          "knockout": false
+        }
+      },
+      "knockout": "elliptical radial paper wash behind [data-knockout]: 0.88 at centre, 0.62 at 55%, 0 at edge."
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main action: ink pill that fills indigo on hover, trailing arrow slides right.",
+      "html": "<a class=\"ds-btn ds-btn-primary\" href=\"#\">See my projects <svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;gap:0.6rem;min-height:3rem;padding:0.7rem 1.4rem;border:1.5px solid var(--ink,#1e2430);border-radius:999px;font-family:var(--font-display,'Bricolage Grotesque',sans-serif);font-weight:600;font-size:1rem;text-decoration:none;cursor:pointer;transition:background-color .25s cubic-bezier(.16,1,.3,1),color .25s cubic-bezier(.16,1,.3,1),border-color .25s cubic-bezier(.16,1,.3,1),transform .25s cubic-bezier(.16,1,.3,1);} .ds-btn svg{transition:transform .3s cubic-bezier(.16,1,.3,1);} .ds-btn:hover svg{transform:translateX(3px);} .ds-btn:active{transform:translateY(1px);} .ds-btn:focus-visible{outline:2px solid var(--indigo,#3a2c8c);outline-offset:3px;} .ds-btn-primary{background:var(--ink,#1e2430);color:var(--paper,#f6f2ea);} .ds-btn-primary:hover{background:var(--indigo,#3a2c8c);border-color:var(--indigo,#3a2c8c);color:var(--paper,#f6f2ea);}"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Secondary action: translucent paper pill with ink outline that inverts on hover; readable over the contour field.",
+      "html": "<a class=\"ds-btn ds-btn-ghost\" href=\"#\">Get in touch</a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;gap:0.6rem;min-height:3rem;padding:0.7rem 1.4rem;border:1.5px solid var(--ink,#1e2430);border-radius:999px;font-family:var(--font-display,'Bricolage Grotesque',sans-serif);font-weight:600;font-size:1rem;text-decoration:none;cursor:pointer;transition:background-color .25s cubic-bezier(.16,1,.3,1),color .25s cubic-bezier(.16,1,.3,1),border-color .25s cubic-bezier(.16,1,.3,1),transform .25s cubic-bezier(.16,1,.3,1);} .ds-btn svg{transition:transform .3s cubic-bezier(.16,1,.3,1);} .ds-btn:hover svg{transform:translateX(3px);} .ds-btn:active{transform:translateY(1px);} .ds-btn:focus-visible{outline:2px solid var(--indigo,#3a2c8c);outline-offset:3px;} .ds-btn-ghost{background:rgba(246,242,234,0.7);color:var(--ink,#1e2430);} .ds-btn-ghost:hover{background:var(--ink,#1e2430);color:var(--paper,#f6f2ea);}"
+    },
+    {
+      "name": "Buttons on the Ink Band",
+      "kind": "button",
+      "refersTo": "button-primary-on-ink",
+      "description": "Closing band swap: paper primary that hovers yellow, transparent ghost with paper outline; yellow focus ring.",
+      "html": "<div class=\"ds-ink\"><a class=\"ds-btn ds-btn-p\" href=\"#\">Get in touch <svg viewBox=\"0 0 24 24\" width=\"18\" height=\"18\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14M13 6l6 6-6 6\"/></svg></a> <a class=\"ds-btn ds-btn-g\" href=\"#\">Download CV (PDF)</a></div>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;gap:0.6rem;min-height:3rem;padding:0.7rem 1.4rem;border:1.5px solid var(--ink,#1e2430);border-radius:999px;font-family:var(--font-display,'Bricolage Grotesque',sans-serif);font-weight:600;font-size:1rem;text-decoration:none;cursor:pointer;transition:background-color .25s cubic-bezier(.16,1,.3,1),color .25s cubic-bezier(.16,1,.3,1),border-color .25s cubic-bezier(.16,1,.3,1),transform .25s cubic-bezier(.16,1,.3,1);} .ds-btn svg{transition:transform .3s cubic-bezier(.16,1,.3,1);} .ds-btn:hover svg{transform:translateX(3px);} .ds-btn:active{transform:translateY(1px);} .ds-btn:focus-visible{outline:2px solid var(--indigo,#3a2c8c);outline-offset:3px;} .ds-ink{background:var(--ink,#1e2430);padding:2rem;display:flex;gap:0.75rem;flex-wrap:wrap;} .ds-btn-p{background:var(--paper,#f6f2ea);color:var(--ink,#1e2430);border-color:var(--paper,#f6f2ea);} .ds-btn-p:hover{background:var(--marker,#f2d44a);border-color:var(--marker,#f2d44a);} .ds-btn-g{background:transparent;color:var(--paper,#f6f2ea);border-color:rgba(246,242,234,0.6);} .ds-btn-g:hover{background:var(--paper,#f6f2ea);color:var(--ink,#1e2430);} .ds-ink .ds-btn:focus-visible{outline-color:var(--marker,#f2d44a);}"
+    },
+    {
+      "name": "Filter Chips",
+      "kind": "chip",
+      "refersTo": "filter-chip",
+      "description": "Hairline pills that toggle; pressed state fills ink.",
+      "html": "<div class=\"ds-filters\"><button class=\"ds-chip\" aria-pressed=\"true\">All</button><button class=\"ds-chip\" aria-pressed=\"false\">Geoscience</button><button class=\"ds-chip\" aria-pressed=\"false\">NLP</button></div>",
+      "css": ".ds-filters{display:flex;flex-wrap:wrap;gap:0.5rem;} .ds-chip{min-height:2.5rem;padding:0.45rem 1rem;border:1px solid var(--rule,rgba(30,36,48,.16));border-radius:999px;background:transparent;color:var(--ink,#1e2430);font-family:var(--font-display,'Bricolage Grotesque',sans-serif);font-size:0.95rem;font-weight:500;cursor:pointer;transition:background-color .2s cubic-bezier(.16,1,.3,1),border-color .2s cubic-bezier(.16,1,.3,1),color .2s cubic-bezier(.16,1,.3,1);} .ds-chip:hover{border-color:var(--ink,#1e2430);} .ds-chip[aria-pressed=\"true\"]{background:var(--ink,#1e2430);border-color:var(--ink,#1e2430);color:var(--paper,#f6f2ea);} .ds-chip:focus-visible{outline:2px solid var(--indigo,#3a2c8c);outline-offset:3px;}"
+    },
+    {
+      "name": "Tags",
+      "kind": "chip",
+      "refersTo": "tag",
+      "description": "Non-interactive taxonomy pills in soft graphite.",
+      "html": "<ul class=\"ds-tags\"><li>CatBoost</li><li>SHAP</li><li>GeoPandas</li></ul>",
+      "css": ".ds-tags{display:flex;flex-wrap:wrap;gap:0.4rem;margin:0;padding:0;list-style:none;} .ds-tags li{padding:0.2rem 0.6rem;border:1px solid var(--rule,rgba(30,36,48,.16));border-radius:999px;font-family:var(--font-display,'Bricolage Grotesque',sans-serif);font-size:0.82rem;color:var(--ink-soft,#545a66);white-space:nowrap;}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Bare text links; 2px indigo underline grows from the left on hover and marks the current page.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\">About</a><a href=\"#\" aria-current=\"page\">Portfolio</a><a href=\"#\">CV</a><a href=\"#\">Contact</a></nav>",
+      "css": ".ds-nav{display:flex;gap:2rem;font-family:var(--font-display,'Bricolage Grotesque',sans-serif);} .ds-nav a{position:relative;color:var(--ink,#1e2430);text-decoration:none;font-size:0.98rem;font-weight:500;padding-block:0.35rem;} .ds-nav a::after{content:\"\";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--indigo,#3a2c8c);transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.16,1,.3,1);} .ds-nav a:hover::after,.ds-nav a[aria-current=\"page\"]::after{transform:scaleX(1);} .ds-nav a[aria-current=\"page\"]{color:var(--indigo,#3a2c8c);} .ds-nav a:focus-visible{outline:2px solid var(--indigo,#3a2c8c);outline-offset:3px;border-radius:2px;}"
+    },
+    {
+      "name": "Ruled Project Row",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "The system's container: ink rule above the list, hairline under each row, mono date column, result line with a highlighter mark.",
+      "html": "<ul class=\"ds-rows\"><li class=\"ds-row\"><div class=\"ds-meta\"><span class=\"ds-mono\">2025</span><span>MBA thesis</span></div><div><h3><a href=\"#\">Gold prospectivity in the Tapajós Mineral Province</a></h3><p class=\"ds-desc\">A classification model trained on geological and geophysical layers.</p><p class=\"ds-result\">Shrank the area worth prospecting to <mark>12.4% of the original territory</mark>.</p></div></li></ul>",
+      "css": ".ds-rows{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink,#1e2430);font-family:var(--font-display,'Bricolage Grotesque',sans-serif);color:var(--ink,#1e2430);} .ds-row{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:1.25rem 2.5rem;padding-block:2rem;border-bottom:1px solid var(--rule,rgba(30,36,48,.16));} .ds-meta{color:var(--ink-soft,#545a66);padding-top:0.35rem;font-size:0.9rem;} .ds-meta span{display:block;} .ds-mono{font-family:var(--font-mono,'Spline Sans Mono',monospace);font-variant-numeric:tabular-nums;} .ds-row h3{margin:0;font-size:clamp(1.6rem,1.4rem + 1vw,2.2rem);font-weight:700;line-height:1.05;letter-spacing:-0.03em;} .ds-row h3 a{color:inherit;text-decoration:none;transition:color .2s cubic-bezier(.16,1,.3,1);} .ds-row h3 a:hover{color:var(--indigo,#3a2c8c);} .ds-desc{margin:0.75rem 0 0;color:var(--ink-soft,#545a66);max-width:60ch;} .ds-result{margin:1rem 0 0;font-weight:600;line-height:1.45;} .ds-result mark{background:linear-gradient(transparent 58%,var(--marker,#f2d44a) 58%);color:inherit;padding-inline:0.1em;}"
+    },
+    {
+      "name": "Contact Channel Row",
+      "kind": "custom",
+      "refersTo": "",
+      "description": "Ruled link row with name, address and a diagonal arrow that slides up-right on hover.",
+      "html": "<ul class=\"ds-ch\"><li><a href=\"#\"><strong>GitHub</strong><span>github.com/jp-alves</span><svg viewBox=\"0 0 24 24\" width=\"22\" height=\"22\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 17 17 7M8 7h9v9\"/></svg></a></li></ul>",
+      "css": ".ds-ch{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink,#1e2430);font-family:var(--font-display,'Bricolage Grotesque',sans-serif);} .ds-ch a{display:grid;grid-template-columns:10rem minmax(0,1fr) auto;align-items:center;gap:1.5rem;padding-block:1.5rem;border-bottom:1px solid var(--rule,rgba(30,36,48,.16));color:var(--ink,#1e2430);text-decoration:none;} .ds-ch strong{font-size:1.4rem;font-weight:600;letter-spacing:-0.02em;transition:color .2s;} .ds-ch span{color:var(--ink-soft,#545a66);} .ds-ch svg{transition:transform .35s cubic-bezier(.16,1,.3,1);} .ds-ch a:hover strong{color:var(--indigo,#3a2c8c);} .ds-ch a:hover svg{transform:translate(4px,-4px);} .ds-ch a:focus-visible{outline:2px solid var(--indigo,#3a2c8c);outline-offset:3px;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Survey Sheet",
+    "overview": "The site is a field survey printed on warm paper. Still graphite contour lines cover the top of every page, drawn from a static noise field, with every fifth line drawn heavier in indigo as an index contour. The pointer is a survey probe: the lines part around it into a clear well with a small crosshair at its centre, and on the home page a coordinate readout and scale bar give the ground its São Paulo location. Below the field, content sits on the same sheet as rows between hairline rules, the way a map legend or a field log is ruled, never as floating cards.\n\nDensity is editorial and calm: one grotesque family set large and tight for headings, generous body leading, long rows with a fixed mono column for dates. Colour is held back so the contour field and the yellow highlighter marks carry the accent. Depth comes only from the paper itself: a deeper paper band, one ink band at the close, and the live canvas behind the text.\n\nThe visual rejection the world was built against is the dark-mode \"data scientist\" template with neon charts and stock gradients. The site is light, printed and measured.",
+    "keyCharacteristics": [
+      "Live contour canvas behind every page head (hero, band, and dark variants), pointer-reactive.",
+      "Warm paper surfaces, graphite ink text, indigo for links and index lines, yellow only as a highlighter.",
+      "One family (Bricolage Grotesque) for everything; Spline Sans Mono only for coordinates, dates and scale figures.",
+      "Content as ruled rows: a 1px ink rule opens a list, hairlines separate its rows.",
+      "Flat sheet: no shadows anywhere.",
+      "Pills for anything you press or filter; 18px soft corners only for figures and the empty-state frame."
+    ],
+    "rules": [
+      {
+        "name": "The Highlighter Rule",
+        "body": "Yellow is a pen, not a paint. On paper it appears only behind ink text (selection, mark underlay, placeholder flag); it is never a text colour on paper and never fills a surface larger than a label.",
+        "section": "colors"
+      },
+      {
+        "name": "The Index Line Rule",
+        "body": "Indigo is the index contour of the interface: links, current location, focus. It is a line colour first; the only place it fills is a primary button on hover.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ink Band Swap",
+        "body": "On the ink surface, paper becomes the text and button colour and yellow replaces indigo for index lines, hover and focus.",
+        "section": "colors"
+      },
+      {
+        "name": "The Numbers-Only Mono Rule",
+        "body": "Spline Sans Mono sets coordinates, dates and measurements, nothing else. Words are always Bricolage.",
+        "section": "typography"
+      },
+      {
+        "name": "The Sentence Case Rule",
+        "body": "No uppercase tracked labels. Labels are small, soft-graphite sentence case.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Sheet Rule",
+        "body": "Nothing floats. If an element needs separation, give it a hairline, a 1px ink rule, or a paper-deep band; never a shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do open every page with a contour field: hero on home, band on inner pages, dark on an ink band.",
+      "Do build lists as ruled rows: 1px ink rule on top, hairline between rows, mono date column at a fixed width on the left.",
+      "Do keep text links indigo with a 1px underline at 0.22em offset that thickens to 2px on hover.",
+      "Do underline a concrete result figure with the yellow highlighter (`<mark>`, hard stop at 58%).",
+      "Do use the single ease-out curve for all transitions and keep entrance motion to the one orchestrated hero moment.",
+      "Do swap indigo for yellow and ink for paper on the ink band."
+    ],
+    "donts": [
+      "Don't add shadows; separation comes from hairlines, ink rules and paper-deep bands.",
+      "Don't set words in Spline Sans Mono; it is for coordinates, dates and measurements only.",
+      "Don't use yellow as text on paper or as a large fill.",
+      "Don't wrap content in floating cards outside the home project carousel; elsewhere the only framed box is the portrait.",
+      "Don't introduce uppercase tracked labels above headings.",
+      "Don't reach for a dark theme with neon chart colours; the sheet is paper."
+    ]
+  }
+}
