@@ -170,7 +170,15 @@ PER_PAGE = {
         'data-filter="all" aria-pressed="true">All<': 'data-filter="all" aria-pressed="true">Todos<',
         ">Geoscience<": ">Geociências<",
         ">Tools<": ">Ferramentas<",
-        ">8 projects<": ">8 projetos<",
+        ">9 projects<": ">9 projetos<",
+        ">Energy &amp; finance<": ">Energia e finanças<",
+        'alt="Histogram of simulated NPV for Argentina LNG at a US$8 LNG price"': 'alt="Histograma do VPL simulado do Argentina LNG com GNL a US$8"',
+        "Can Vaca Muerta gas survive an LNG glut?": "O gás de Vaca Muerta sobrevive a um excesso de GNL?",
+        "A probabilistic valuation of the US$51bn Argentina LNG project: Vaca Muerta well data, decline curves, a cash flow under the RIGI tax regime and a 10,000-scenario Monte Carlo.":
+            "Um valuation probabilístico do projeto Argentina LNG, de US$51 bi: dados de poços de Vaca Muerta, curvas de declínio, fluxo de caixa sob o regime tributário RIGI e um Monte Carlo com 10.000 cenários.",
+        "Breakeven at <mark>US$7.7/MMBtu FOB</mark>, with a 78% chance of losing value if a glut holds LNG at US$8.":
+            "Breakeven de <mark>US$7,7/MMBtu FOB</mark>, com 78% de chance de destruir valor se um excesso de oferta mantiver o GNL a US$8.",
+        "<li>Decline curves</li>": "<li>Curvas de declínio</li>",
         "Gold prospectivity in the Tapajós Mineral Province": "Prospectividade de ouro na Província Mineral do Tapajós",
         "A classification model trained on geological and geophysical layers to predict where gold deposits are likely in the Brazilian Amazon. The method accounts for the imbalanced data, and SHAP explains the predictions.":
             "Um modelo de classificação treinado com camadas geológicas e geofísicas para prever onde é provável encontrar depósitos de ouro na Amazônia brasileira. O método leva em conta o desbalanceamento dos dados, e o SHAP explica as previsões.",

@@ -59,7 +59,7 @@
         <div>
           <h1>Portfolio</h1>
           <p>Projects in geoscience, statistics, machine learning, NLP and SQL, with the code on GitHub.</p>
-          <p class="last-updated">Last updated <time datetime="2026-11-30">30.11.2026</time></p>
+          <p class="last-updated">Last updated <time datetime="2026-12-05">05.12.2026</time></p>
         </div>
       </div>
     </section>
@@ -74,10 +74,24 @@
           <button class="filter-btn" type="button" data-filter="geo" aria-pressed="false">Geoscience</button>
           <button class="filter-btn" type="button" data-filter="nlp" aria-pressed="false">NLP</button>
           <button class="filter-btn" type="button" data-filter="sql" aria-pressed="false">SQL</button>
+          <button class="filter-btn" type="button" data-filter="finance" aria-pressed="false">Energy &amp; finance</button>
           <button class="filter-btn" type="button" data-filter="tools" aria-pressed="false">Tools</button>
         </fieldset>
-        <p class="filter-count" data-filter-count aria-live="polite">8 projects</p>
+        <p class="filter-count" data-filter-count aria-live="polite">9 projects</p>
         <ul class="projects">
+          <li class="project" data-topics="finance">
+                        <img class="project-img" src="assets/projects/lng.webp" alt="Histogram of simulated NPV for Argentina LNG at a US$8 LNG price" width="960" height="600" loading="lazy">
+            <div>
+              <p class="card-meta"><span class="mono">Dec 2026</span> Valuation</p>
+              <h3><a href="https://github.com/jp-alves/vaca-muerta-lng-valuation">Can Vaca Muerta gas survive an LNG glut?</a></h3>
+              <p class="project-desc">A probabilistic valuation of the US$51bn Argentina LNG project: Vaca Muerta well data, decline curves, a cash flow under the RIGI tax regime and a 10,000-scenario Monte Carlo.</p>
+              <p class="project-result">Breakeven at <mark>US$7.7/MMBtu FOB</mark>, with a 78% chance of losing value if a glut holds LNG at US$8.</p>
+            </div>
+            <div class="project-side">
+              <ul class="tags"><li>Monte Carlo</li><li>DCF</li><li>Decline curves</li><li>SciPy</li></ul>
+              <div class="project-links"><a href="https://github.com/jp-alves/vaca-muerta-lng-valuation">Code on GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+            </div>
+          </li>
           <li class="project" data-topics="tools">
                         <img class="project-img" src="assets/projects/links.webp" alt="Lightning Links extension home screen" width="960" height="600" loading="lazy">
             <div>
