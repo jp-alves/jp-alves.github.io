@@ -64,6 +64,8 @@ COMMON = {
     'alt="Rose diagrams of lineament orientations"': 'alt="Diagramas de roseta das orientações dos lineamentos"',
     'alt="Scatter plot of porosity against permeability"': 'alt="Gráfico de dispersão de porosidade contra permeabilidade"',
     'alt="SQL Murder Mystery thumbnail"': 'alt="Miniatura do SQL Murder Mystery"',
+    'alt="Histogram of simulated NPV for Argentina LNG at a US$8 LNG price"': 'alt="Histograma do VPL simulado do Argentina LNG com GNL a US$8"',
+    "Can Vaca Muerta gas survive an LNG glut?": "O gás de Vaca Muerta sobrevive a um excesso de GNL?",
     'alt="Lightning Links extension home screen"': 'alt="Tela inicial da extensão Lightning Links"',
 }
 
@@ -93,6 +95,7 @@ PER_PAGE = {
         "Gold prospectivity in the Tapajós": "Prospectividade de ouro no Tapajós",
         "CatBoost cut the gold search area to 12.4% of the territory.":
             "O CatBoost reduziu a área de busca por ouro a 12,4% do território.",
+        "Breakeven at US$7.7/MMBtu, with a 78% chance of losing value in a glut.": "Breakeven de US$7,7/MMBtu, com 78% de chance de destruir valor num excesso de oferta.",
         "News sentiment and PRIO3 returns": "Sentimento de notícias e retornos da PRIO3",
         "Returns up to 30 points higher after neutral or positive news.":
             "Retornos até 30 pontos maiores após notícias neutras ou positivas.",
@@ -172,8 +175,6 @@ PER_PAGE = {
         ">Tools<": ">Ferramentas<",
         ">9 projects<": ">9 projetos<",
         ">Energy &amp; finance<": ">Energia e finanças<",
-        'alt="Histogram of simulated NPV for Argentina LNG at a US$8 LNG price"': 'alt="Histograma do VPL simulado do Argentina LNG com GNL a US$8"',
-        "Can Vaca Muerta gas survive an LNG glut?": "O gás de Vaca Muerta sobrevive a um excesso de GNL?",
         "A probabilistic valuation of the US$51bn Argentina LNG project: Vaca Muerta well data, decline curves, a cash flow under the RIGI tax regime and a 10,000-scenario Monte Carlo.":
             "Um valuation probabilístico do projeto Argentina LNG, de US$51 bi: dados de poços de Vaca Muerta, curvas de declínio, fluxo de caixa sob o regime tributário RIGI e um Monte Carlo com 10.000 cenários.",
         "Breakeven at <mark>US$7.7/MMBtu FOB</mark>, with a 78% chance of losing value if a glut holds LNG at US$8.":

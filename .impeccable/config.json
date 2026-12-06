@@ -20,6 +20,24 @@
         ],
         "createdAt": "2026-11-27T04:02:22.190Z",
         "reason": "Model judgment: hairline-ruled lists (projects, strata, channels, CV entries) intentionally sit flush against their rules with vertical padding; no boxed containers affected"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "pt/index.html"
+        ],
+        "createdAt": "2026-12-06T01:32:11.193Z",
+        "reason": "user confirmed: false positive caused by the layered contour background behind the footer"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-06T01:34:05.189Z",
+        "reason": "user confirmed: false positive caused by the layered contour background behind the footer"
       }
     ]
   }
